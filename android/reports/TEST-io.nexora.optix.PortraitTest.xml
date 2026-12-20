@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="io.nexora.optix.PortraitTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-19T16:50:15" hostname="e2b.local" time="0.031">
+  <properties/>
+  <testcase name="edges" classname="io.nexora.optix.PortraitTest" time="0.007"/>
+  <testcase name="group" classname="io.nexora.optix.PortraitTest" time="0.002"/>
+  <testcase name="stale" classname="io.nexora.optix.PortraitTest" time="0.001"/>
+  <testcase name="invalid" classname="io.nexora.optix.PortraitTest" time="0.02"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
